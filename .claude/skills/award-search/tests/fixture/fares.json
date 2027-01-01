@@ -1,0 +1,137 @@
+{
+ "CAN 2027-02-18 2027-02-21": {
+  "状態": "完了",
+  "直行": 118820,
+  "乗継1回": 59014,
+  "一覧先頭": 59014,
+  "表示一致": true,
+  "確認": "2027-01-01 12:43",
+  "url": "https://www.tour.ne.jp/w_air/list/?dpt_airport=KIX%7CCAN&dst_airport=CAN%7CKIX&slice_info=air.KIX-air.CAN%7Cair.CAN-air.KIX#dpt_date=20270218%7C20270221&mode=batch"
+ },
+ "PEK 2027-01-16 2027-01-18": {
+  "状態": "完了",
+  "直行": 80180,
+  "乗継1回": 57153,
+  "一覧先頭": 57153,
+  "表示一致": true,
+  "確認": "2027-01-01 12:43",
+  "url": "https://www.tour.ne.jp/w_air/list/?dpt_airport=KIX%7CPEK&dst_airport=PEK%7CKIX&slice_info=air.KIX-air.PEK%7Cair.PEK-air.KIX#dpt_date=20270116%7C20270118&mode=batch"
+ },
+ "PVG 2027-02-12 2027-02-15": {
+  "状態": "完了",
+  "直行": 100788,
+  "乗継1回": 94010,
+  "一覧先頭": 94010,
+  "表示一致": true,
+  "確認": "2027-01-01 12:43",
+  "url": "https://www.tour.ne.jp/w_air/list/?dpt_airport=KIX%7CPVG&dst_airport=PVG%7CKIX&slice_info=air.KIX-air.PVG%7Cair.PVG-air.KIX#dpt_date=20270212%7C20270215&mode=batch"
+ },
+ "PVG 2027-02-12 2027-02-14": {
+  "状態": "完了",
+  "直行": 102291,
+  "乗継1回": 94450,
+  "一覧先頭": 94450,
+  "表示一致": true,
+  "確認": "2027-01-01 12:43",
+  "url": "https://www.tour.ne.jp/w_air/list/?dpt_airport=KIX%7CPVG&dst_airport=PVG%7CKIX&slice_info=air.KIX-air.PVG%7Cair.PVG-air.KIX#dpt_date=20270212%7C20270214&mode=batch"
+ },
+ "PEK 2027-01-15 2027-01-17": {
+  "状態": "完了",
+  "直行": 85295,
+  "乗継1回": 57153,
+  "一覧先頭": 57153,
+  "表示一致": true,
+  "確認": "2027-01-01 12:43",
+  "url": "https://www.tour.ne.jp/w_air/list/?dpt_airport=KIX%7CPEK&dst_airport=PEK%7CKIX&slice_info=air.KIX-air.PEK%7Cair.PEK-air.KIX#dpt_date=20270115%7C20270117&mode=batch"
+ },
+ "ICN 2027-02-13 2027-02-16": {
+  "状態": "完了",
+  "直行": 36333,
+  "乗継1回": 67551,
+  "一覧先頭": 36333,
+  "表示一致": true,
+  "確認": "2027-01-01 12:43",
+  "url": "https://www.tour.ne.jp/w_air/list/?dpt_airport=KIX%7CICN&dst_airport=ICN%7CKIX&slice_info=air.KIX-air.ICN%7Cair.ICN-air.KIX#dpt_date=20270213%7C20270216&mode=batch"
+ },
+ "PVG 2027-01-08 2027-01-10": {
+  "状態": "完了",
+  "直行": 63449,
+  "乗継1回": 57045,
+  "一覧先頭": 57045,
+  "表示一致": true,
+  "確認": "2027-01-01 12:43",
+  "url": "https://www.tour.ne.jp/w_air/list/?dpt_airport=KIX%7CPVG&dst_airport=PVG%7CKIX&slice_info=air.KIX-air.PVG%7Cair.PVG-air.KIX#dpt_date=20270108%7C20270110&mode=batch"
+ },
+ "CAN 2027-01-09 2027-01-12": {
+  "状態": "完了",
+  "直行": 142798,
+  "乗継1回": 59014,
+  "一覧先頭": 59014,
+  "表示一致": true,
+  "確認": "2027-01-01 12:43",
+  "url": "https://www.tour.ne.jp/w_air/list/?dpt_airport=KIX%7CCAN&dst_airport=CAN%7CKIX&slice_info=air.KIX-air.CAN%7Cair.CAN-air.KIX#dpt_date=20270109%7C20270112&mode=batch"
+ },
+ "DLC 2027-02-20 2027-02-23": {
+  "状態": "完了",
+  "直行": null,
+  "乗継1回": 56582,
+  "一覧先頭": 56582,
+  "表示一致": true,
+  "確認": "2027-01-01 12:43",
+  "url": "https://www.tour.ne.jp/w_air/list/?dpt_airport=KIX%7CDLC&dst_airport=DLC%7CKIX&slice_info=air.KIX-air.DLC%7Cair.DLC-air.KIX#dpt_date=20270220%7C20270223&mode=batch"
+ },
+ "ICN 2027-02-19 2027-02-22": {
+  "状態": "完了",
+  "直行": 37529,
+  "乗継1回": 59247,
+  "一覧先頭": 37529,
+  "表示一致": true,
+  "確認": "2027-01-01 12:43",
+  "url": "https://www.tour.ne.jp/w_air/list/?dpt_airport=KIX%7CICN&dst_airport=ICN%7CKIX&slice_info=air.KIX-air.ICN%7Cair.ICN-air.KIX#dpt_date=20270219%7C20270222&mode=batch"
+ },
+ "MNL 2027-02-13 2027-02-15": {
+  "状態": "完了",
+  "直行": 51970,
+  "乗継1回": 59551,
+  "一覧先頭": 51970,
+  "表示一致": true,
+  "確認": "2027-01-01 12:43",
+  "url": "https://www.tour.ne.jp/w_air/list/?dpt_airport=KIX%7CMNL&dst_airport=MNL%7CKIX&slice_info=air.KIX-air.MNL%7Cair.MNL-air.KIX#dpt_date=20270213%7C20270215&mode=batch"
+ },
+ "MNL 2027-02-12 2027-02-15": {
+  "状態": "完了",
+  "直行": 50127,
+  "乗継1回": 57856,
+  "一覧先頭": 50127,
+  "表示一致": true,
+  "確認": "2027-01-01 12:44",
+  "url": "https://www.tour.ne.jp/w_air/list/?dpt_airport=KIX%7CMNL&dst_airport=MNL%7CKIX&slice_info=air.KIX-air.MNL%7Cair.MNL-air.KIX#dpt_date=20270212%7C20270215&mode=batch"
+ },
+ "DLC 2027-02-19 2027-02-21": {
+  "状態": "完了",
+  "直行": 103289,
+  "乗継1回": 57115,
+  "一覧先頭": 57115,
+  "表示一致": true,
+  "確認": "2027-01-01 12:44",
+  "url": "https://www.tour.ne.jp/w_air/list/?dpt_airport=KIX%7CDLC&dst_airport=DLC%7CKIX&slice_info=air.KIX-air.DLC%7Cair.DLC-air.KIX#dpt_date=20270219%7C20270221&mode=batch"
+ },
+ "HKG 2027-02-22 2027-02-24": {
+  "状態": "完了",
+  "直行": 41624,
+  "乗継1回": 43720,
+  "一覧先頭": 41624,
+  "表示一致": true,
+  "確認": "2027-01-01 12:44",
+  "url": "https://www.tour.ne.jp/w_air/list/?dpt_airport=KIX%7CHKG&dst_airport=HKG%7CKIX&slice_info=air.KIX-air.HKG%7Cair.HKG-air.KIX#dpt_date=20270222%7C20270224&mode=batch"
+ },
+ "BKK 2027-01-09 2027-01-11": {
+  "状態": "完了",
+  "直行": 58492,
+  "乗継1回": 59720,
+  "一覧先頭": 62781,
+  "表示一致": false,
+  "確認": "2027-01-01 12:44",
+  "url": "https://www.tour.ne.jp/w_air/list/?dpt_airport=KIX%7CBKK&dst_airport=BKK%7CKIX&slice_info=air.KIX-air.BKK%7Cair.BKK-air.KIX#dpt_date=20270109%7C20270111&mode=batch"
+ }
+}
